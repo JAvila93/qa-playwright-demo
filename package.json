@@ -1,0 +1,22 @@
+{
+  "name": "qa-playwright-demo",
+  "version": "1.0.0",
+  "description": "QA automation framework build with Typescript and Playwright for UI and API testing.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JAvila93/qa-playwright-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JAvila93/qa-playwright-demo/issues"
+  },
+  "homepage": "https://github.com/JAvila93/qa-playwright-demo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  }
+}
